@@ -26,7 +26,7 @@ Esta é a conta de engenharia da at Hand. Ela administra os repositórios da org
 
 | Solução | Para quê |
 |---|---|
-| **Assessment** | Diagnóstico de maturidade com questionários, relatórios e PDF timbrado |
+| **FormsAtHand** | Formulários de assessment com diagnóstico de maturidade, relatórios e PDF timbrado |
 | **Discovery IA (Nexus)** | Encontra o fluxo de trabalho em que a IA gera mais retorno |
 | **Solomon IA** | Assistente corporativo de IA generativa na AWS |
 | **CRM at Hand** | Funil de vendas, contatos, tarefas e relatórios comerciais |
